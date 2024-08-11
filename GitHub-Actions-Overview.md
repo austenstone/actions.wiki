@@ -1,34 +1,34 @@
-# GitHub Actions Overview
 
-## Intro to Concepts
 
-### Workflow, Job, Step
+# Intro to Concepts
 
-### Action: Marketplace Action, Custom Actions (Composite Action)
+## Workflow, Job, Step
 
-### Runner: GitHub-Hosted Runner (GHR) and Self-Hosted Runner (SHR)
+## Action: Marketplace Action, Custom Actions (Composite Action)
 
-### ARC: Actions Runtime Configuration
+## Runner: GitHub-Hosted Runner (GHR) and Self-Hosted Runner (SHR)
 
-### Workflow Trigger
+## ARC: Actions Runtime Configuration
 
-## GitHub Actions Ethos
+## Workflow Trigger
 
-### Essence/Opinionation
+# GitHub Actions Ethos
 
-### Traceability
+## Essence/Opinionation
 
-### Reusability (DRY)
+## Traceability
 
-### Ephemerality
+## Reusability (DRY)
 
-### Extensibility: Do Anything You Want
+## Ephemerality
 
-### Easy to Get Started
+## Extensibility: Do Anything You Want
 
-## How to Author Workflow Files
+## Easy to Get Started
 
-### The Developer Loop: Writing, Testing, Debugging
+# How to Author Workflow Files
+
+## The Developer Loop: Writing, Testing, Debugging
 
 Writing a workflow file is as simple as creating a `.yml` file in the `.github/workflows` directory of your repository.
 
@@ -36,7 +36,7 @@ To test your workflow file you will push it to your repository and navigate to t
 
 When the workflow run is complete you can view the logs of each step to see what happened.
 
-### GitHub CLI
+## GitHub CLI
 
 The GitHub CLI brings GitHub to the terminal. It's also preinstalled on all GitHub runners!
 
@@ -67,7 +67,7 @@ For the list of available extensions for the gh cli, see the topic [`gh-extensio
 [Manual](https://cli.github.com/manual/)
 [Using GitHub CLI in workflows](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/using-github-cli-in-workflows)
 
-### VS Code extension
+## VS Code extension
 
 There is a VS Code extension that provides syntax highlighting, intellisense, and more! This is a must have when authoring workflows.
 
@@ -75,24 +75,24 @@ There is a VS Code extension that provides syntax highlighting, intellisense, an
 
 ![alt text](images/vscode-extension-1.png)
 
-### Copilot
+## Copilot
 
 GitHub Copilot is an AI pair programmer that helps you write code faster and with less effort. It can be incredibly useful when writing GitHub Actions workflows. Leverage the completion or chat feature to get help with writing your workflows.
 
 [GitHub Copilot](https://copilot.github.com/)
 
-### Actions Loves JavaScript
+## Actions Loves JavaScript
 
 One of the most popular languages for writing actions is JavaScript. This is because it is easy to get started with and has a lot of community support.
 
-#### GitHub Actions ToolKit
+### GitHub Actions ToolKit
 
 The GitHub Actions ToolKit provides a set of packages to make creating actions easier.
 
 * [Actions Toolkit](https://github.com/actions/toolkit?tab=readme-ov-file#readme)
 * [Creating a JavaScript action](https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action)
 
-### Custom Actions
+## Custom Actions
 
 There are three types of custom actions:
 * [JavaScript](https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action)
@@ -101,7 +101,7 @@ There are three types of custom actions:
 
 * [About custom actions](https://docs.github.com/en/actions/creating-actions/about-custom-actions)
 
-### Github-script
+## Github-script
 
 This action makes it easy to quickly write a script in your workflow that uses the GitHub API and the workflow run context. The GitHub Actions Toolkit is pre-installed and available for use in the script you write.
 
@@ -168,222 +168,222 @@ jobs:
 ```
 </details>
 
-### Expressions
+## Expressions
 
 [Expressions](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/expressions)
 
-## How to Trigger/Initiate Workflow Runs
+# How to Trigger/Initiate Workflow Runs
 
-### Summary of Event Grid That Triggers Workflows
+## Summary of Event Grid That Triggers Workflows
 
-### Configuring Input (Activity Types): Conditionally Trigger
+## Configuring Input (Activity Types): Conditionally Trigger
 
-### Event: Workflow Dispatch + Inputs and Outputs
+## Event: Workflow Dispatch + Inputs and Outputs
 
-### Event: Workflow Run
+## Event: Workflow Run
 
-### Event: Schedule
+## Event: Schedule
 
-### Non-Core CI/CD Use Cases
+## Non-Core CI/CD Use Cases
 
-### Concurrency: Order of Workflow Runs Based on When Trigger Happened
+## Concurrency: Order of Workflow Runs Based on When Trigger Happened
 
-### Re-running Workflows
+## Re-running Workflows
 
-## How to Structure/Manage Jobs in the Workflow
+# How to Structure/Manage Jobs in the Workflow
 
-### Understanding the 1:1 Job-to-Runner Mapping
+## Understanding the 1:1 Job-to-Runner Mapping
 
-### Parallelization of Jobs
+## Parallelization of Jobs
 
-### Linking Jobs
+## Linking Jobs
 
-### Matrices
+## Matrices
 
-### Job Timeouts
+## Job Timeouts
 
-### Sharing Artifacts Between Jobs
+## Sharing Artifacts Between Jobs
 
-### Running Jobs in Containers / Service Containers
+## Running Jobs in Containers / Service Containers
 
-### Environments: Controls How/When a Job is Run Based on Protection Rules Set, Limits Branches, Scopes Secrets
+## Environments: Controls How/When a Job is Run Based on Protection Rules Set, Limits Branches, Scopes Secrets
 
-### Conditional Jobs/Steps
+## Conditional Jobs/Steps
 
-### Permissions for Jobs
+## Permissions for Jobs
 
 There is a default token called `GITHUB_TOKEN`.
 
 [Assigning permissions to jobs](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/assigning-permissions-to-jobs)
 
-## How to Use and Create Actions (Marketplace)
+# How to Use and Create Actions (Marketplace)
 
-### What is an Action?
+## What is an Action?
 
-### Types of Actions
+## Types of Actions
 
-### Action Outputs
+## Action Outputs
 
-### Securing Usage of Actions
+## Securing Usage of Actions
 
-### Creating Your Own Actions
+## Creating Your Own Actions
 
-### Cool Actions to Look Out For: github-script, Anything by GitHub, Major Cloud Providers, Terraform, Docker
+## Cool Actions to Look Out For: github-script, Anything by GitHub, Major Cloud Providers, Terraform, Docker
 
-## How to Organize, Share, and Scale Workflows
+# How to Organize, Share, and Scale Workflows
 
-### Reusable Workflows (and Outputs)
+## Reusable Workflows (and Outputs)
 
-### Composite Actions
+## Composite Actions
 
-### Required Workflows (per Repo Rulesets)
+## Required Workflows (per Repo Rulesets)
 
-### Starter Workflows
+## Starter Workflows
 
-### Managing Updates to Workflows/Actions
+## Managing Updates to Workflows/Actions
 
-### Monorepo vs Polyrepo
+## Monorepo vs Polyrepo
 
-## How to Manage Artifacts / Caching
+# How to Manage Artifacts / Caching
 
-### Artifact Attestations
+## Artifact Attestations
 
-### Retention Period
+## Retention Period
 
-### Sharing Artifacts Between Jobs
+## Sharing Artifacts Between Jobs
 
-### Caching Dependencies
+## Caching Dependencies
 
-### Caching Limits
+## Caching Limits
 
-### Rotating Cache
+## Rotating Cache
 
-## How to Create and Manage Secrets
+# How to Create and Manage Secrets
 
-### GitHub Secret Store (libsodium)
+## GitHub Secret Store (libsodium)
 
-### Org-Level, Repo-Level, and Env-Level Secrets (Scope)
+## Org-Level, Repo-Level, and Env-Level Secrets (Scope)
 
-### Scoping/Limiting Secrets
+## Scoping/Limiting Secrets
 
-### OIDC Access to Cloud Environments
+## OIDC Access to Cloud Environments
 
-### Reusable Workflows and Secrets
+## Reusable Workflows and Secrets
 
-### Redacting Secrets
+## Redacting Secrets
 
-### Integrating with 3rd Party Key Vaults/HSMs
+## Integrating with 3rd Party Key Vaults/HSMs
 
-## How to Create and Manage Runners
+# How to Create and Manage Runners
 
-### Based on Azure and Ephemeral
+## Based on Azure and Ephemeral
 
-### Types and Sizes of Runners (and OSes)
+## Types and Sizes of Runners (and OSes)
 
-### GHRs vs SHRs
+## GHRs vs SHRs
 
-### ARC: Actions Runtime Configuration
+## ARC: Actions Runtime Configuration
 
-### Runner Groups
+## Runner Groups
 
-### Managed Runner GHR Images and Custom GHR Images
+## Managed Runner GHR Images and Custom GHR Images
 
-### GHR Networking
+## GHR Networking
 
-### Static IPs
+## Static IPs
 
-### VNET Injection (Azure Private Networking)
+## VNET Injection (Azure Private Networking)
 
-### API Gateways
+## API Gateways
 
-### Wireguard
+## Wireguard
 
-### Runner Labels
+## Runner Labels
 
-### Auto-scaling and Scale Limits
+## Auto-scaling and Scale Limits
 
-## How to Govern Usage
+# How to Govern Usage
 
-### Repository Rulesets
+## Repository Rulesets
 
-### Push Rulesets: Control Who Can Push Changes
+## Push Rulesets: Control Who Can Push Changes
 
-### Branch Rulesets
+## Branch Rulesets
 
-### Environment Protection Rules: Custom Gating
+## Environment Protection Rules: Custom Gating
 
-### Allow List for Marketplace Actions
+## Allow List for Marketplace Actions
 
-### Spending Limits and Budgets/Cost Centers (BvN)
+## Spending Limits and Budgets/Cost Centers (BvN)
 
-### Actions Policies
+## Actions Policies
 
-### Allow List for Marketplace Actions
+## Allow List for Marketplace Actions
 
-### Enable/Disable Actions
+## Enable/Disable Actions
 
-### Audit Log
+## Audit Log
 
-### Status Checks
+## Status Checks
 
-## How to Observe What’s Going on with CI/CD
+# How to Observe What’s Going on with CI/CD
 
-### Actions Usage Metrics
+## Actions Usage Metrics
 
-### Job Summaries
+## Job Summaries
 
-### Alerting/Notifications: Finished, Failed
+## Alerting/Notifications: Finished, Failed
 
-### 3rd Party Tools: DataDog, Trunk, etc.
+## 3rd Party Tools: DataDog, Trunk, etc.
 
-### Stats on Runner Utilization
+## Stats on Runner Utilization
 
-### Workflow Run History
+## Workflow Run History
 
-### Pinning and Searching Workflows
+## Pinning and Searching Workflows
 
-### Logging
+## Logging
 
-## How to Manage Cost and Billing
+# How to Manage Cost and Billing
 
-### Pricing
+## Pricing
 
-### Entitlements
+## Entitlements
 
-### Billing Page in GitHub (Soon to be BvN)
+## Billing Page in GitHub (Soon to be BvN)
 
-### CSV Usage Download and GitHub Usage Report Viewer
+## CSV Usage Download and GitHub Usage Report Viewer
 
-### Invoicing
+## Invoicing
 
-### Paying Through GitHub vs MSFT Azure
+## Paying Through GitHub vs MSFT Azure
 
-## How to Migrate
+# How to Migrate
 
-### Importer
+## Importer
 
-### VS Code Extension + Copilot
+## VS Code Extension + Copilot
 
-## Understanding Platform Limits
+# Understanding Platform Limits
 
-### Concurrency Limit
+## Concurrency Limit
 
-### API Rate Limits
+## API Rate Limits
 
-### Reusable Workflow Limit
+## Reusable Workflow Limit
 
-### Workflow Run Time
+## Workflow Run Time
 
-### Job Execution Time
+## Job Execution Time
 
-### Matrix Size
+## Matrix Size
 
-### Cache Size per Repo
+## Cache Size per Repo
 
-### Queue Limit
+## Queue Limit
 
-### Artifact and Log Retention
+## Artifact and Log Retention
 
-### Exception Process
+## Exception Process
 
 [Usage Limits, Billing, and Administration Documentation](https://docs.github.com/en/actions/administering-github-actions/usage-limits-billing-and-administration)
